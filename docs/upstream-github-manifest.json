@@ -1,0 +1,270 @@
+{
+ "kind": "github",
+ "repo": "DesignSparkrs/RadioGlobe",
+ "commit": "6f22ee8826a409eb5dc68316abf4b3145055426e",
+ "url": "https://github.com/DesignSparkrs/RadioGlobe/tree/6f22ee8826a409eb5dc68316abf4b3145055426e",
+ "mirror_dir": "source/upstream/github",
+ "license": "Apache-2.0 (LICENSE file at commit; GitHub API license apache-2.0)",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "mode": "100644",
+   "bytes": 431,
+   "git_blob_sha": "21b5ca2e012db4166257535f0fbf2939027ffcb3",
+   "sha256": "92dea0dac8d55c419a4e33e127ce50d03c80d29c07312ebebc1e35ae9ce9b5e2"
+  },
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "bytes": 35,
+   "git_blob_sha": "65591c755c4378672dcd1bba5da01ac73f53ea18",
+   "sha256": "613312e0f39b4ec3e04a7aaf79bbee717279501f50df52c51d500961b903d0fb"
+  },
+  {
+   "path": ".python-version",
+   "mode": "100644",
+   "bytes": 5,
+   "git_blob_sha": "2c0733315e415bfb5e5b353f9996ecd964d395b2",
+   "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93"
+  },
+  {
+   "path": "CHANGES.md",
+   "mode": "100644",
+   "bytes": 1398,
+   "git_blob_sha": "49324ce08aa9431352c699d8a4e995a5f9daa8c1",
+   "sha256": "a7fe862fb50b6c5b967a68f01145f9e766695dccf021013308570bf2fd8c6ae6"
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "bytes": 11357,
+   "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "bytes": 11179,
+   "git_blob_sha": "ec33f0468e3c9df3fffde72fdccf2f7a4ea1835e",
+   "sha256": "955751be6c6cdf23051e348f043cde9c3369221cd79378289dcbfc5892348115"
+  },
+  {
+   "path": "board/RadioGlobe Gerber Plots.zip",
+   "mode": "100644",
+   "bytes": 26874,
+   "git_blob_sha": "c3e6898cdd4a57f575fa78ecc0818c97a121557d",
+   "sha256": "bd7a9238a4eb1932160d07225a79ce27641ed2a6b0486633dec96ee744303235"
+  },
+  {
+   "path": "board/RasPi-BplusHAT_DS - Bottom Copper.gbr",
+   "mode": "100644",
+   "bytes": 55450,
+   "git_blob_sha": "e2f787947cb60937f34b21b50450ecdfd4f79486",
+   "sha256": "b9a9ac3984355bbce9bc531990136a88d6eb0a66df93411f8bb4f2b99c4dda5e"
+  },
+  {
+   "path": "board/RasPi-BplusHAT_DS - Bottom Solder Mask.gbr",
+   "mode": "100644",
+   "bytes": 1676,
+   "git_blob_sha": "5ab4a7d3a03088e06e16a090bdf0a16e78755d78",
+   "sha256": "6fa722bdf6390e28b49c1b77e3a9f7048b38e89c239950be640087e36181724f"
+  },
+  {
+   "path": "board/RasPi-BplusHAT_DS - NC Drill Data - [Through Hole].drl",
+   "mode": "100644",
+   "bytes": 2139,
+   "git_blob_sha": "b2e0792f0538417d62cdd8f4d8434024c3f0d144",
+   "sha256": "cf68caf2e2e871856e2af52761cfc91addb8f6d52ff74bfbcee6e4be50c893cb"
+  },
+  {
+   "path": "board/RasPi-BplusHAT_DS - Top Copper.gbr",
+   "mode": "100644",
+   "bytes": 48528,
+   "git_blob_sha": "e095c3abc6c70bde44aa8753bd92f4cd752013d3",
+   "sha256": "df4b5b376556de8e5fd2d6e9f83e5d5b4dcc7aab90e5e12ee2b3f67a91e8ec55"
+  },
+  {
+   "path": "board/RasPi-BplusHAT_DS - Top Silkscreen.gbr",
+   "mode": "100644",
+   "bytes": 26799,
+   "git_blob_sha": "c137ae37b6c88426ba0d64c85fcd105045fbff4d",
+   "sha256": "dde62c2aa9f1acc50a27aa24e9f7ac32a4b0f00aa104960b875ccb6a6f5e693f"
+  },
+  {
+   "path": "board/RasPi-BplusHAT_DS - Top Solder Mask.gbr",
+   "mode": "100644",
+   "bytes": 1919,
+   "git_blob_sha": "ed508dcc808631f0241f186035d617dfce183d73",
+   "sha256": "a64c3266ef8ab42026c8743bcf1c53dde58ecfb940a1ed707d3e43b360881a95"
+  },
+  {
+   "path": "board/RasPi-Radio Globe PCB Bottom Copper plus Silkscreen.pdf",
+   "mode": "100644",
+   "bytes": 19002,
+   "git_blob_sha": "3920af50eb20aaed3f5e128ea2a9322d7b940fb5",
+   "sha256": "54c211a81a5622659c271f7e77950940d99c36b64acb09742070de4e8c428dda"
+  },
+  {
+   "path": "board/RasPi-Radio Globe PCB Top Copper plus Silkscreen.pdf",
+   "mode": "100644",
+   "bytes": 19175,
+   "git_blob_sha": "02201cc417e3eba90cdfe50abe7edfb6070b398c",
+   "sha256": "da827002db872ea8608a869d597eb7c4342f367558ac2e222eef95d9274c3aae"
+  },
+  {
+   "path": "board/RasPi-Radio Globe PCB.pdf",
+   "mode": "100644",
+   "bytes": 73712,
+   "git_blob_sha": "d2c0fc634bbc3d12677ececf61643571b6eac356",
+   "sha256": "6fd7984fa969e570c15b8479ce0cbfce37ba594c8ff852ee3470900308fe8367"
+  },
+  {
+   "path": "board/RasPi-Radio Globe Sch.pdf",
+   "mode": "100644",
+   "bytes": 151763,
+   "git_blob_sha": "934f212788e37647ca1f37e7825e0bc228447954",
+   "sha256": "4647c9ecbe9d3bb30c654c0055627a254d34b54e3c91867e63597846503cdfbe"
+  },
+  {
+   "path": "hello.py",
+   "mode": "100644",
+   "bytes": 93,
+   "git_blob_sha": "3b47ecc3cff99c0d4c556d55d359c666fbead2d4",
+   "sha256": "31c2f9f25f8ee25307ade981ed00ab914e70051c071fa6a0ed98700173acc7fa"
+  },
+  {
+   "path": "img/radioglobe.webp",
+   "mode": "100644",
+   "bytes": 21788,
+   "git_blob_sha": "e5ce209f261cf5c2707125f75cf43925718604ec",
+   "sha256": "dfd7dc45b367538dda142971a50849753ea8c384d60fe9cca0bd602253668526"
+  },
+  {
+   "path": "install.sh",
+   "mode": "100755",
+   "bytes": 3452,
+   "git_blob_sha": "373a615b866f21965617fd94697ea1cfc011a886",
+   "sha256": "7911ab85468eba5557a372ef7e6b67a99a333f136e2939a6f330cf668d9f5094"
+  },
+  {
+   "path": "pyproject.toml",
+   "mode": "100644",
+   "bytes": 302,
+   "git_blob_sha": "82918aedcb898a33cf7d54c5e45844b9ecfe4630",
+   "sha256": "2ee026d84b1859fd9730e0610ab8f7c38965d1ba3a36f69ab2202484aa41b2a1"
+  },
+  {
+   "path": "radioglobe/button.py",
+   "mode": "100644",
+   "bytes": 3323,
+   "git_blob_sha": "cff1831c774d34232e7323860c766c252d9cb394",
+   "sha256": "088c51393daa7c82617baab69fbb1debba2de5431e5b1e8a756fac933847435b"
+  },
+  {
+   "path": "radioglobe/database.py",
+   "mode": "100644",
+   "bytes": 6469,
+   "git_blob_sha": "8adc2e1193833635be6c5dab919c8773b4b7b1f2",
+   "sha256": "665b7970e8e05e103b9121c871713f70c676a26f48c1126e874380c5c982029e"
+  },
+  {
+   "path": "radioglobe/dial.py",
+   "mode": "100644",
+   "bytes": 2830,
+   "git_blob_sha": "9657ed004e005c70866182b834e0937fab1ad0f7",
+   "sha256": "b223ef1e9df88d31d51e6cfc783def6034cd1e6335f378b146c9cbba28092672"
+  },
+  {
+   "path": "radioglobe/display.py",
+   "mode": "100644",
+   "bytes": 5723,
+   "git_blob_sha": "05973f6faf4a4db6d47efb4d1cf60ea75e8d60ca",
+   "sha256": "e32e2435d625122c36cf407d2965db6530446ad12c0a3af5d0b83baf4a0e1143"
+  },
+  {
+   "path": "radioglobe/main.py",
+   "mode": "100644",
+   "bytes": 19379,
+   "git_blob_sha": "d465f25c1a8e6c01c3cb73ac4e41b59434b1e2a0",
+   "sha256": "9088cafee6d1fc9c9723e814cd7361044fa93a26c9a6d97adcf7713b17eee62e"
+  },
+  {
+   "path": "radioglobe/positional_encoders.py",
+   "mode": "100644",
+   "bytes": 4016,
+   "git_blob_sha": "b7545496a1a829c9a6cc0dca5830a3af92130442",
+   "sha256": "bd00da580814568584ab8d19e71b904d8940789b12ea6c89b9701d1d053ea5fb"
+  },
+  {
+   "path": "radioglobe/rgb_led.py",
+   "mode": "100644",
+   "bytes": 3902,
+   "git_blob_sha": "6641115a34d9c58d7c74ebf353f27f6e61696c78",
+   "sha256": "1fdb34cacb9e2f7e76a063e174dcc017ec7e8adf5ecae8a4022bc360b27fe2bc"
+  },
+  {
+   "path": "radioglobe/scheduler.py",
+   "mode": "100644",
+   "bytes": 2359,
+   "git_blob_sha": "df653d62a1b570f29cfc8af8410cdac26e2795c5",
+   "sha256": "a4fd2356008c0598de64178f587ace03e79ae800c1f8ae16664d208c40fbbdaf"
+  },
+  {
+   "path": "radioglobe/streaming.py",
+   "mode": "100644",
+   "bytes": 2001,
+   "git_blob_sha": "ecef178b1165cd353d61247834259871d54b86df",
+   "sha256": "4605463d47c41bdd130f8f8d450ec397e94efa554990010db65373c7c7ba56ba"
+  },
+  {
+   "path": "radioglobe/ui_manager.py",
+   "mode": "100644",
+   "bytes": 2809,
+   "git_blob_sha": "cb66a00b0f1c390790ff0da8a49cc1bc74c19b6a",
+   "sha256": "b362e38c83acffd82c4d317739a60d8d4a350b6930b1dbee653f7a732af6594b"
+  },
+  {
+   "path": "requirements.txt",
+   "mode": "100644",
+   "bytes": 287,
+   "git_blob_sha": "4343cf81dc483762f991f6a10f5a3d6b3d30507e",
+   "sha256": "32fcd1800a555b17f68f24c0ba928557127115d1a79c802a465c1fa5418bf46f"
+  },
+  {
+   "path": "services/radioglobe.service",
+   "mode": "100644",
+   "bytes": 887,
+   "git_blob_sha": "d1b39af1733e3edc8e8048fb55977b188c66f4b2",
+   "sha256": "d5b6ae991060fcb4d49071649ca55f9e304f965562771312261e1fc497730dab"
+  },
+  {
+   "path": "services/streaming.service",
+   "mode": "100644",
+   "bytes": 677,
+   "git_blob_sha": "3410a20c2117d09eb6e536fc6e1288ed4887bed5",
+   "sha256": "b62050c4677dbf2abf96a7a6b48bf1d98e9f1a527bcbc4f5d322560770824898"
+  },
+  {
+   "path": "stations/stations.json",
+   "mode": "100644",
+   "bytes": 1437675,
+   "git_blob_sha": "8557e42aad31829cb9f514d67590486fda3060bd",
+   "sha256": "422f34aa09b4b7eaac3f07113a32cd04ed95804c5ba68f31927fd6ff4b616628"
+  },
+  {
+   "path": "stations/update_stations.py",
+   "mode": "100755",
+   "bytes": 2400,
+   "git_blob_sha": "a3516888666b579bfeb92f8d12090e8a89f1b354",
+   "sha256": "3eb7f18753677ae876ab5c336ee3fbe08f8005a54058123844ca68e46dcf687b"
+  },
+  {
+   "path": "uv.lock",
+   "mode": "100644",
+   "bytes": 19174,
+   "git_blob_sha": "1b3a2357d77f4bbc49f700590e635d8040b97e3e",
+   "sha256": "994dddf5fe95a636b0fdec6787d852c7f5c67776d3bdc9ffa1353d5ae1202025"
+  }
+ ],
+ "excluded_from_mirror": []
+}

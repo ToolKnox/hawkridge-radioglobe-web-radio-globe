@@ -1,0 +1,5 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/RadioGlobe-Spin-to-Search-Over-Web-Radio-2000-Stat/ by Jude Pullen (Hey Jude), for DesignSpark / RS Components.
+Covers the article text, the attached STL files and the author photos.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+Code: https://github.com/DesignSparkrs/RadioGlobe @ 6f22ee8826a409eb5dc68316abf4b3145055426e - Apache License 2.0 (source/upstream/github/LICENSE), incl. the HAT Gerbers and schematic.
