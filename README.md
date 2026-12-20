@@ -310,6 +310,8 @@ connect) as described in the upstream README, and switch the speaker on only aft
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-radioglobe-web-radio-globe/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=radioglobe-web-radio-globe)
 - [Bill of Material (PDF)](docs/RadioGlobe%20Web%20Radio%20Globe%20with%20Raspberry%20Pi%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/RadioGlobe%20Web%20Radio%20Globe%20with%20Raspberry%20Pi%20-%20Build%20Guide.pdf)
 
